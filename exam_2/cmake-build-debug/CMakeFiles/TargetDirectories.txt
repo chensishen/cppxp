@@ -1,0 +1,3 @@
+G:/code/cppexp/exam_2/cmake-build-debug/CMakeFiles/exam_2.dir
+G:/code/cppexp/exam_2/cmake-build-debug/CMakeFiles/edit_cache.dir
+G:/code/cppexp/exam_2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
